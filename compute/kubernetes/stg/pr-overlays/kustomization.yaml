@@ -3,7 +3,6 @@ kind: Kustomization
 resources:
   - pr-1007
   - pr-1011
-  - pr-699
   - pr-704
   - pr-744
   - pr-756

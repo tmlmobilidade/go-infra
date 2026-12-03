@@ -1,4 +1,4 @@
-# Maps (prd) — Terraform
+# Kuma (prd) — Terraform
 
 Open Street Map tile server
 

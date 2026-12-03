@@ -48,21 +48,6 @@ spec:
 apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:
-  name: host-pr-1015
-  namespace: ingress-nginx
-  annotations:
-    nginx.org/mergeable-ingress-type: "master"
-    nginx.org/ssl-redirect: "true"
-spec:
-  ingressClassName: nginx
-  tls:
-    - hosts: [pr-1015.go-stg.tmlmobilidade.pt]
-  rules:
-    - host: pr-1015.go-stg.tmlmobilidade.pt
----
-apiVersion: networking.k8s.io/v1
-kind: Ingress
-metadata:
   name: host-pr-704
   namespace: ingress-nginx
   annotations:

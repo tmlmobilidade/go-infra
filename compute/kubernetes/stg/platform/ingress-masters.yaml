@@ -194,18 +194,3 @@ spec:
     - hosts: [pr-989.go-stg.tmlmobilidade.pt]
   rules:
     - host: pr-989.go-stg.tmlmobilidade.pt
----
-apiVersion: networking.k8s.io/v1
-kind: Ingress
-metadata:
-  name: host-pr-999
-  namespace: ingress-nginx
-  annotations:
-    nginx.org/mergeable-ingress-type: "master"
-    nginx.org/ssl-redirect: "true"
-spec:
-  ingressClassName: nginx
-  tls:
-    - hosts: [pr-999.go-stg.tmlmobilidade.pt]
-  rules:
-    - host: pr-999.go-stg.tmlmobilidade.pt

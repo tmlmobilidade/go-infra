@@ -32,6 +32,7 @@ spec:
       - stg-platform-rawdb
       - stg-platform-godb
       - stg-platform-labdb
+      - stg-platform-uptime
     logging:
       enabled: true
       cluster: go-stg

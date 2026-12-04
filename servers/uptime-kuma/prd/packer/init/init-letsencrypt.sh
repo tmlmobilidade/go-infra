@@ -7,7 +7,7 @@
 email="iso@tmlmobilidade.pt"
 staging=0 # Set to 1 if you're testing your setup to avoid hitting request limits
 
-primary_domain="kuma.go.tmlmobilidade.pt"
+primary_domain="uptime.go.tmlmobilidade.pt"
 
 # # #
 # STARTUP

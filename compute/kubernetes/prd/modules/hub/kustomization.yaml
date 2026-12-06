@@ -4,6 +4,7 @@ resources:
   - secrets.yaml
   - api
   - eta
+  - frontend-docs
   - frontend-navegante-app
   - frontend-videowall
   - publish-alerts

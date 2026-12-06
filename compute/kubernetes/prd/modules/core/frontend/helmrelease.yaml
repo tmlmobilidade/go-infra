@@ -27,7 +27,7 @@ spec:
       targetPort: 3000
     ingress:
       enabled: true
-      path: /core
+      path: /
       pathType: Prefix
     probes:
       startup:

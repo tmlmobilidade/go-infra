@@ -6,7 +6,7 @@
 --
 --   docker compose exec -T postgis psql -U osm -d osm -v ON_ERROR_STOP=1 < sql/03-cache.sql
 --
--- Slot mapping (must stay aligned with GO packages-new/providers/locations/src/levels.ts):
+-- Slot mapping (must stay aligned with GO packages-nodejs/providers/locations/src/levels.ts):
 --   ES: admin_level 2 → 4 → 6 → 8
 --   PT: admin_level 2 → 6|4 → 7 → 8  (slot 1 allows level 6 then 4 via level_order)
 --

@@ -27,7 +27,7 @@ The SQL builder supports ES (2 → 4 → 6 → 8) and PT (2 → 6|4 → 7 → 8)
 bounding-box centers or the nearest polygon vertex for parent matching. It attaches
 to the nearest available ancestor slot, includes boundary points, and keeps names
 in ICU English order. Geometry never leaves PostgreSQL. The SQL slot mapping must
-stay aligned with GO's `packages-new/providers/locations/src/levels.ts`.
+stay aligned with GO's `packages-nodejs/providers/locations/src/levels.ts`.
 
 The published `cache` row (`locations-administrative-tree`) contains the
 JSON `cache_value` consumed by GO (today an array of country roots). Publication and dataset readiness commit

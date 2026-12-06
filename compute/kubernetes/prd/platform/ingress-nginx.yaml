@@ -86,7 +86,7 @@ spec:
             proxy_set_header X-Forwarded-Proto $scheme;
             proxy_set_header X-Forwarded-Host $host;
           http-snippets: |
-            # Frontend documents and Next.js navigation must follow the current deployment.
+            # Next.js HTML / RSC navigation must follow the current deployment (bypass cache).
             map $http_accept $go_frontend_request {
               default 0;
               ~*text/(?:html|x-component) 1;
@@ -102,15 +102,10 @@ spec:
               max_size=1g
               inactive=1h
               use_temp_path=off;
-            upstream docs_upstream {
-              least_conn;
-              server prd-docs.prd-docs.svc.cluster.local:80 max_fails=3 fail_timeout=5s;
-              keepalive 10;
-            }
           server-snippets: |
             # Also accept NLB IP / any Host on this vhost (PRD has a single host).
             # Keep this in ConfigMap — Master annotation server-snippets would override
-            # the rest of this block (docs, errors, cache).
+            # the rest of this block (errors, cache).
             server_name go.tmlmobilidade.pt ~^.*$;
             # Honor upstream cache headers, except for frontend HTML and navigation.
             proxy_cache go_cache;
@@ -139,96 +134,3 @@ spec:
             location ^~ /hub/api/v1/plans/gtfs/cm {
               rewrite ^/hub/api/v1/plans/gtfs/cm(.*)$ /hub/api/v1/LA3SO/plans/gtfs$1 permanent;
             }
-            # location = / {
-            #   proxy_http_version 1.1;
-            #   proxy_set_header Connection "";
-            #   proxy_set_header Host $host;
-            #   proxy_set_header X-Real-IP $remote_addr;
-            #   proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-            #   proxy_set_header X-Forwarded-Proto $scheme;
-            #   proxy_pass http://docs_upstream;
-            # }
-            # location ^~ /_next/ {
-            #   proxy_http_version 1.1;
-            #   proxy_set_header Connection "";
-            #   proxy_set_header Host $host;
-            #   proxy_set_header X-Real-IP $remote_addr;
-            #   proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-            #   proxy_set_header X-Forwarded-Proto $scheme;
-            #   proxy_pass http://docs_upstream;
-            # }
-            # location ^~ /assets/ {
-            #   proxy_http_version 1.1;
-            #   proxy_set_header Connection "";
-            #   proxy_set_header Host $host;
-            #   proxy_set_header X-Real-IP $remote_addr;
-            #   proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-            #   proxy_set_header X-Forwarded-Proto $scheme;
-            #   proxy_pass http://docs_upstream;
-            # }
-            # location ^~ /api/ {
-            #   proxy_http_version 1.1;
-            #   proxy_set_header Connection "";
-            #   proxy_set_header Host $host;
-            #   proxy_set_header X-Real-IP $remote_addr;
-            #   proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-            #   proxy_set_header X-Forwarded-Proto $scheme;
-            #   proxy_pass http://docs_upstream;
-            # }
-            # location ^~ /reference {
-            #   proxy_http_version 1.1;
-            #   proxy_set_header Connection "";
-            #   proxy_set_header Host $host;
-            #   proxy_set_header X-Real-IP $remote_addr;
-            #   proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-            #   proxy_set_header X-Forwarded-Proto $scheme;
-            #   proxy_pass http://docs_upstream;
-            # }
-            # location ^~ /lab/ {
-            #   proxy_http_version 1.1;
-            #   proxy_set_header Connection "";
-            #   proxy_set_header Host $host;
-            #   proxy_set_header X-Real-IP $remote_addr;
-            #   proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-            #   proxy_set_header X-Forwarded-Proto $scheme;
-            #   proxy_pass http://docs_upstream;
-            # }
-            # location ^~ /brand/ {
-            #   proxy_http_version 1.1;
-            #   proxy_set_header Connection "";
-            #   proxy_set_header Host $host;
-            #   proxy_set_header X-Real-IP $remote_addr;
-            #   proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-            #   proxy_set_header X-Forwarded-Proto $scheme;
-            #   proxy_pass http://docs_upstream;
-            # }
-            # location ^~ /files/ {
-            #   proxy_http_version 1.1;
-            #   proxy_set_header Connection "";
-            #   proxy_set_header Host $host;
-            #   proxy_set_header X-Real-IP $remote_addr;
-            #   proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-            #   proxy_set_header X-Forwarded-Proto $scheme;
-            #   proxy_pass http://docs_upstream;
-            # }
-            # location ^~ /map/ {
-            #   proxy_http_version 1.1;
-            #   proxy_set_header Connection "";
-            #   proxy_set_header Host $host;
-            #   proxy_set_header X-Real-IP $remote_addr;
-            #   proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-            #   proxy_set_header X-Forwarded-Proto $scheme;
-            #   proxy_pass http://docs_upstream;
-            # }
-            # location = /icon.png {
-            #   proxy_http_version 1.1;
-            #   proxy_set_header Connection "";
-            #   proxy_set_header Host $host;
-            #   proxy_pass http://docs_upstream;
-            # }
-            # location = /manifest.webmanifest {
-            #   proxy_http_version 1.1;
-            #   proxy_set_header Connection "";
-            #   proxy_set_header Host $host;
-            #   proxy_pass http://docs_upstream;
-            # }

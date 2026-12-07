@@ -3,7 +3,7 @@ kind: Kustomization
 resources:
   - secrets.yaml
   - api
-  - docs
+  - frontend-docs
   - eta
   - frontend-navegante-app
   - frontend-videowall

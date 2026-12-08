@@ -1,5 +1,5 @@
 > [!TIP]
-> For creating issue, use the @tmlmobilidade/go repo.
+> Issues are tracked in the [@tmlmobilidade/go](https://github.com/tmlmobilidade/go) repository.
 
 # Infrastructure deployment
 

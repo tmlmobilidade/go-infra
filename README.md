@@ -1,3 +1,6 @@
+> [!TIP]
+> For creating issue, use the @tmlmobilidade/go repo.
+
 # Infrastructure deployment
 
 GO needs to run somewhere. We took great care to ensure it can run anywhere.

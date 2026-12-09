@@ -4,3 +4,10 @@ metadata:
   name: pr-1017-tracker
   annotations:
     operator.1password.io/auto-restart: "true"
+---
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: pr-1017-apex
+  annotations:
+    operator.1password.io/auto-restart: "true"

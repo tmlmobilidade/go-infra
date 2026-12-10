@@ -17,6 +17,9 @@ resources:
   - pt-cimat-flaviamobil-api-fetch
   - pt-cimat-flaviamobil-rawdb-stream
   - pt-cimat-flaviamobil-rawdb-sync
+  - pt-cimbal-aba-api-fetch
+  - pt-cimbal-aba-rawdb-stream
+  - pt-cimbal-aba-rawdb-sync
   - pt-cimts-api-fetch
   - pt-cimts-rawdb-stream
   - pt-cimts-rawdb-sync

@@ -23,6 +23,9 @@ resources:
   - tracker-pt-cimat-flaviamobil-api-fetch.yaml
   - tracker-pt-cimat-flaviamobil-rawdb-stream.yaml
   - tracker-pt-cimat-flaviamobil-rawdb-sync.yaml
+  - tracker-pt-cimbal-aba-api-fetch.yaml
+  - tracker-pt-cimbal-aba-rawdb-stream.yaml
+  - tracker-pt-cimbal-aba-rawdb-sync.yaml
   - tracker-pt-cimra-cira-busway-api-fetch.yaml
   - tracker-pt-cimra-cira-busway-rawdb-stream.yaml
   - tracker-pt-cimra-cira-busway-rawdb-sync.yaml

@@ -39,4 +39,6 @@ spec:
       cluster: go-prd
       loki:
         secretName: prd-platform-loki
-    env: []
+    env:
+      - name: OSM_PBF_URL
+        value: https://download.geofabrik.de/europe/portugal-latest.osm.pbf

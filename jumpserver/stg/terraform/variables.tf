@@ -94,9 +94,9 @@ variable "base_image_ocid" {
 	The OCID of the base image to use for the VM.
 	It is recommended to use a *minimal* Ubuntu image to reduce the final image size.
 	This should be regularly updated to the latest available minimal Ubuntu image.
-	Current image is set to: Canonical-Ubuntu-24.04-Minimal-aarch64-2026.02.28-0"
+	Current image is set to: Canonical-Ubuntu-24.04-Minimal-aarch64-2026.09.18-0"
 	EOT
-	default = "ocid1.image.oc1.eu-frankfurt-1.aaaaaaaav7j5fmkuvwreezyn7pkyyzgexm4uaobnceclctrmkj2urjvo6e5a"
+	default = "ocid1.image.oc1.eu-frankfurt-1.aaaaaaaajaghw334hsp2tdpln4iz2cxxugc7umhdfbzuuz5cmiwrruypc74a"
 }
 
 variable "vm_shape" {

@@ -138,21 +138,6 @@ spec:
 apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:
-  name: host-pr-932
-  namespace: ingress-nginx
-  annotations:
-    nginx.org/mergeable-ingress-type: "master"
-    nginx.org/ssl-redirect: "true"
-spec:
-  ingressClassName: nginx
-  tls:
-    - hosts: [pr-932.go-stg.tmlmobilidade.pt]
-  rules:
-    - host: pr-932.go-stg.tmlmobilidade.pt
----
-apiVersion: networking.k8s.io/v1
-kind: Ingress
-metadata:
   name: host-pr-936
   namespace: ingress-nginx
   annotations:

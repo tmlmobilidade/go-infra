@@ -23,13 +23,13 @@ resources:
   - pt-cimts-api-fetch
   - pt-cimts-rawdb-stream
   - pt-cimts-rawdb-sync
-  # - pt-imt-siga-cam-rawdb-stream
-  # - pt-imt-siga-cam-rawdb-sync
-  # - pt-imt-siga-hf-rawdb-stream
-  # - pt-imt-siga-hf-rawdb-sync
-  # - pt-imt-siga-rodoeste-rawdb-stream
-  # - pt-imt-siga-rodoeste-rawdb-sync
-  # - pt-imt-siga-ws-stream
+  - pt-imt-siga-cam-rawdb-stream
+  - pt-imt-siga-cam-rawdb-sync
+  - pt-imt-siga-hf-rawdb-stream
+  - pt-imt-siga-hf-rawdb-sync
+  - pt-imt-siga-rodoeste-rawdb-stream
+  - pt-imt-siga-rodoeste-rawdb-sync
+  - pt-imt-siga-ws-stream
   - pt-tml-ccfl-api-fetch
   - pt-tml-ccfl-rawdb-stream
   - pt-tml-ccfl-rawdb-sync

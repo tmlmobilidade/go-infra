@@ -29,6 +29,7 @@ spec:
       enabled: false
     secrets:
       - stg-platform-rawdb
+      - prd-platform-godb
       - stg-platform-labdb
     logging:
       enabled: true

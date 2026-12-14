@@ -3,3 +3,4 @@ kind: Kustomization
 resources:
   - pr-1124
   - pr-1138
+  - pr-1139

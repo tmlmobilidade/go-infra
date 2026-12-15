@@ -107,8 +107,6 @@ spec:
             # Keep this in ConfigMap — Master annotation server-snippets would override
             # the rest of this block (errors, cache).
             server_name go.tmlmobilidade.pt ~^.*$;
-            # Docs moved: /reference/... -> /hub/docs/...
-            rewrite ^/reference(?:/(.*))?$ /hub/docs/$1 permanent;
             # Honor upstream cache headers, except for frontend HTML and navigation.
             proxy_cache go_cache;
             # Retire entries written before HTML and navigation were excluded.
@@ -122,6 +120,8 @@ spec:
             # Custom error pages (replaces community defaultBackend / custom-http-errors).
             proxy_intercept_errors on;
             error_page 404 500 501 502 503 504 = @go_error_pages;
+            # Docs moved: /reference/... -> /hub/docs/...
+            rewrite ^/reference(?:/(.*))?$ /hub/docs/$1 permanent;
             location @go_error_pages {
               internal;
               proxy_intercept_errors off;

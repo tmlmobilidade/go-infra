@@ -4,7 +4,6 @@ resources:
   - namespaces.yaml
   - ingress-nginx.yaml
   - ingress-masters.yaml
-  - ingress-redirect-reference.yaml
   - nginx-error-pages
   - onepassword-connect.yaml
   - keel.yaml

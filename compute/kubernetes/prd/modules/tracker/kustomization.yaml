@@ -38,6 +38,7 @@ resources:
   - pt-tml-cm-core-stream
   - pt-tml-cm-rl-rawdb-stream
   - pt-tml-cm-rl-rawdb-sync
+  - pt-tml-cm-tst-api-fetch
   - pt-tml-cm-tst-rawdb-stream
   - pt-tml-cm-tst-rawdb-sync
   - pt-tml-cm-va-rawdb-stream

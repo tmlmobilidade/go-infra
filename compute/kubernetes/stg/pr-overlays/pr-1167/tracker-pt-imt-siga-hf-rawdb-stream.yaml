@@ -30,7 +30,7 @@ spec:
       host: pr-1167.go-stg.tmlmobilidade.pt
     secrets:
       - stg-platform-rawdb
-      - prd-platform-godb
+      - stg-platform-godb
       - stg-platform-labdb
     logging:
       enabled: true

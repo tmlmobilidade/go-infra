@@ -18,6 +18,4 @@ resources:
   - operation-rides-feeder.yaml
   - operation-rides-locker.yaml
   - operation-rides-sync.yaml
-  - operation-sams-examiner.yaml
-  - operation-sams-feeder.yaml
   - operation-secrets.yaml

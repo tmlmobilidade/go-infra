@@ -12,5 +12,3 @@ resources:
   - rides-feeder
   - rides-locker
   - rides-sync
-  # - sams-examiner
-  # - sams-feeder

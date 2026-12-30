@@ -28,7 +28,7 @@ spec:
     ingress:
       enabled: false
     secrets:
-      - prd-platform-clickhouse
+      - prd-platform-labdb
     logging:
       enabled: true
       cluster: go-prd

@@ -29,7 +29,7 @@ spec:
       enabled: true
       host: pr-1173.go-stg.tmlmobilidade.pt
     secrets:
-      - stg-platform-clickhouse
+      - stg-platform-labdb
     logging:
       enabled: true
       cluster: go-stg
